@@ -14,11 +14,11 @@ x install pandoc
 
 ## Code insight
 
-Total: **122,054** lines of code across **603** files in the top 5 languages.
+Total: **122,362** lines of code across **603** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 103,885 | 13,726 | 9,936 | 368 |
+| Haskell | 104,190 | 13,767 | 9,944 | 368 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,194 | 178 | 202 | 46 |
 | Yaml | 2,572 | 173 | 55 | 130 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.14` (2026-11-12)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-29
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,115 · **Forks**: 4,362 · **Open issues**: 8,470 · **Contributors**: 603
+- **Stars**: 47,121 · **Forks**: 4,349 · **Open issues**: 8,471 · **Contributors**: 603
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1898 · **Open PRs**: 86 · **Closed issues**: 7511 · **Open issues**: 959 · **Commits**: 19879
+- **Releases**: 163 · **Merged PRs**: 1898 · **Open PRs**: 85 · **Closed issues**: 7511 · **Open issues**: 960 · **Commits**: 19906
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 52 | 9 | 18 | 11 | 219 |
-| last60d | 2026-09-29 | 4 | 76 | 11 | 63 | 23 | 467 |
-| 90d | 2026-08-30 | 4 | 92 | 14 | 96 | 33 | 923 |
-| last180d | 2026-06-01 | 8 | 119 | 17 | 152 | 48 | 1176 |
-| 360d | 2025-12-03 | 11 | 167 | 19 | 294 | 87 | 1616 |
-| last720d | 2024-12-08 | 24 | 290 | 26 | 635 | 135 | 2021 |
+| 30d | 2026-10-30 | 1 | 43 | 7 | 17 | 11 | 214 |
+| last60d | 2026-09-30 | 3 | 75 | 10 | 61 | 24 | 411 |
+| 90d | 2026-08-31 | 4 | 92 | 13 | 94 | 34 | 943 |
+| last180d | 2026-06-02 | 8 | 119 | 16 | 151 | 49 | 1175 |
+| 360d | 2025-12-04 | 11 | 167 | 18 | 292 | 88 | 1653 |
+| last720d | 2024-12-09 | 23 | 290 | 25 | 635 | 136 | 2038 |
 
 ## Release assets
 
@@ -81,24 +81,6 @@ Lowest-scoring checks:
 | [pandoc-3.14-x86_64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.pkg) | 26.2 MiB | `native/darwin/x64` |
 | [pandoc-3.14-x86_64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.zip) | 26.2 MiB | `native/darwin/x64` |
 
-## Distribution status
-
-Reported by **306** distros on [repology.org](https://repology.org/project/pandoc). **18** are ✅ on the latest upstream release, **129** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.11` | ⚠️ outdated |
-| Debian 14 | `3.11` | ⚠️ outdated |
-| Debian 13 | `3.1.11.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.7.0.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.1.3` | ⚠️ outdated |
-| Arch | `3.11` | ⚠️ outdated |
-| Homebrew | `3.14` | ✅ latest |
-| Fedora rawhide | `3.7.0.2` | ⚠️ outdated |
-| Nix unstable | `3.9.0.2` | ⚠️ outdated |
-| Void | `3.6` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.14` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pandoc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:44:47Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:29:39Z._
