@@ -26,13 +26,13 @@ Total: **122,555** lines of code across **603** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.3 / 10**
+Overall score: **6.6 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (0/10) — Found 1/26 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (0/10) — branch protection not enabled on development/release branches
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.14` (2026-11-12)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,136 · **Forks**: 4,348 · **Open issues**: 8,472 · **Contributors**: 604
+- **Stars**: 47,163 · **Forks**: 4,351 · **Open issues**: 8,472 · **Contributors**: 604
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1900 · **Open PRs**: 85 · **Closed issues**: 7512 · **Open issues**: 960 · **Commits**: 19934
+- **Releases**: 163 · **Merged PRs**: 1900 · **Open PRs**: 91 · **Closed issues**: 7512 · **Open issues**: 960 · **Commits**: 19935
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 45 | 7 | 17 | 11 | 264 |
-| last60d | 2026-10-01 | 3 | 77 | 10 | 61 | 24 | 461 |
-| 90d | 2026-09-01 | 4 | 94 | 13 | 94 | 34 | 993 |
-| last180d | 2026-06-03 | 8 | 121 | 16 | 152 | 49 | 1225 |
-| 360d | 2025-12-05 | 11 | 169 | 18 | 291 | 88 | 1703 |
-| last720d | 2024-12-10 | 23 | 292 | 25 | 634 | 136 | 2066 |
+| 30d | 2026-11-01 | 1 | 45 | 13 | 16 | 11 | 265 |
+| last60d | 2026-10-02 | 3 | 76 | 16 | 54 | 24 | 462 |
+| 90d | 2026-09-02 | 4 | 94 | 19 | 94 | 34 | 994 |
+| last180d | 2026-06-04 | 8 | 121 | 22 | 152 | 49 | 1226 |
+| 360d | 2025-12-06 | 11 | 169 | 24 | 291 | 88 | 1704 |
+| last720d | 2024-12-11 | 23 | 292 | 31 | 632 | 135 | 2061 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:55:57Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:08:48Z._
