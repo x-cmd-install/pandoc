@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,168 · **Forks**: 4,351 · **Open issues**: 8,477 · **Contributors**: 605
+- **Stars**: 47,191 · **Forks**: 4,352 · **Open issues**: 8,481 · **Contributors**: 605
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1901 · **Open PRs**: 90 · **Closed issues**: 7515 · **Open issues**: 962 · **Commits**: 19937
+- **Releases**: 163 · **Merged PRs**: 1901 · **Open PRs**: 92 · **Closed issues**: 7515 · **Open issues**: 966 · **Commits**: 19937
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 45 | 12 | 16 | 15 | 268 |
-| last60d | 2026-10-03 | 3 | 77 | 15 | 55 | 28 | 471 |
-| 90d | 2026-09-03 | 4 | 95 | 18 | 93 | 38 | 1003 |
-| last180d | 2026-06-05 | 7 | 122 | 21 | 152 | 53 | 1235 |
-| 360d | 2025-12-07 | 11 | 170 | 23 | 292 | 90 | 1713 |
-| last720d | 2024-12-12 | 23 | 293 | 30 | 634 | 138 | 2062 |
+| 30d | 2026-11-04 | 1 | 43 | 13 | 15 | 18 | 268 |
+| last60d | 2026-10-05 | 3 | 77 | 17 | 51 | 32 | 471 |
+| 90d | 2026-09-05 | 4 | 94 | 20 | 91 | 42 | 1003 |
+| last180d | 2026-06-07 | 7 | 122 | 23 | 152 | 56 | 1235 |
+| 360d | 2025-12-09 | 11 | 170 | 25 | 290 | 92 | 1713 |
+| last720d | 2024-12-14 | 23 | 291 | 32 | 632 | 142 | 2060 |
 
 ## Release assets
 
@@ -81,6 +81,24 @@ Lowest-scoring checks:
 | [pandoc-3.14-x86_64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.pkg) | 26.2 MiB | `native/darwin/x64` |
 | [pandoc-3.14-x86_64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.zip) | 26.2 MiB | `native/darwin/x64` |
 
+## Distribution status
+
+Reported by **301** distros on [repology.org](https://repology.org/project/pandoc). **19** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.11` | ⚠️ outdated |
+| Debian 14 | `3.11` | ⚠️ outdated |
+| Debian 13 | `3.1.11.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.7.0.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.1.3` | ⚠️ outdated |
+| Arch | `3.11` | ⚠️ outdated |
+| Homebrew | `3.14` | ✅ latest |
+| Fedora rawhide | `3.7.0.2` | ⚠️ outdated |
+| Nix unstable | `3.11` | ⚠️ outdated |
+| Void | `3.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.14` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pandoc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +108,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:34:59Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:29:52Z._
