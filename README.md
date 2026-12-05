@@ -14,11 +14,11 @@ x install pandoc
 
 ## Code insight
 
-Total: **122,669** lines of code across **605** files in the top 5 languages.
+Total: **122,781** lines of code across **605** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 104,458 | 13,864 | 9,970 | 368 |
+| Haskell | 104,571 | 13,902 | 9,980 | 368 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
 | Yaml | 2,588 | 173 | 55 | 132 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.14` (2026-11-12)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,191 · **Forks**: 4,352 · **Open issues**: 8,481 · **Contributors**: 605
+- **Stars**: 47,220 · **Forks**: 4,357 · **Open issues**: 8,481 · **Contributors**: 605
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1901 · **Open PRs**: 92 · **Closed issues**: 7515 · **Open issues**: 966 · **Commits**: 19937
+- **Releases**: 163 · **Merged PRs**: 1914 · **Open PRs**: 93 · **Closed issues**: 7519 · **Open issues**: 962 · **Commits**: 19962
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 43 | 13 | 15 | 18 | 268 |
-| last60d | 2026-10-05 | 3 | 77 | 17 | 51 | 32 | 471 |
-| 90d | 2026-09-05 | 4 | 94 | 20 | 91 | 42 | 1003 |
-| last180d | 2026-06-07 | 7 | 122 | 23 | 152 | 56 | 1235 |
-| 360d | 2025-12-09 | 11 | 170 | 25 | 290 | 92 | 1713 |
-| last720d | 2024-12-14 | 23 | 291 | 32 | 632 | 142 | 2060 |
+| 30d | 2026-11-05 | 1 | 56 | 14 | 19 | 14 | 308 |
+| last60d | 2026-10-06 | 3 | 89 | 18 | 53 | 27 | 511 |
+| 90d | 2026-09-06 | 4 | 107 | 21 | 95 | 38 | 1043 |
+| last180d | 2026-06-08 | 7 | 135 | 24 | 154 | 52 | 1275 |
+| 360d | 2025-12-10 | 11 | 183 | 25 | 293 | 87 | 1753 |
+| last720d | 2024-12-15 | 23 | 304 | 33 | 634 | 138 | 2085 |
 
 ## Release assets
 
@@ -93,7 +93,7 @@ Reported by **301** distros on [repology.org](https://repology.org/project/pando
 | Ubuntu 26.04 LTS | `3.7.0.2` | ⚠️ outdated |
 | Ubuntu 24.04 LTS | `3.1.3` | ⚠️ outdated |
 | Arch | `3.11` | ⚠️ outdated |
-| Homebrew | `3.14` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
 | Fedora rawhide | `3.7.0.2` | ⚠️ outdated |
 | Nix unstable | `3.11` | ⚠️ outdated |
 | Void | `3.6` | ⚠️ outdated |
@@ -108,4 +108,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:29:52Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:59:08Z._
