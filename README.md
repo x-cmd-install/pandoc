@@ -14,14 +14,14 @@ x install pandoc
 
 ## Code insight
 
-Total: **122,980** lines of code across **605** files in the top 5 languages.
+Total: **123,045** lines of code across **605** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 104,769 | 13,972 | 9,999 | 368 |
+| Haskell | 104,835 | 13,981 | 10,014 | 368 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
-| Yaml | 2,589 | 173 | 55 | 132 |
+| Yaml | 2,588 | 173 | 55 | 132 |
 | Html | 1,472 | 24 | 30 | 12 |
 
 ## OpenSSF Scorecard
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,304 · **Forks**: 4,365 · **Open issues**: 8,498 · **Contributors**: 607
+- **Stars**: 47,327 · **Forks**: 4,364 · **Open issues**: 8,500 · **Contributors**: 607
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1925 · **Open PRs**: 95 · **Closed issues**: 7531 · **Open issues**: 967 · **Commits**: 19997
+- **Releases**: 163 · **Merged PRs**: 1927 · **Open PRs**: 95 · **Closed issues**: 7532 · **Open issues**: 968 · **Commits**: 20001
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 65 | 16 | 26 | 18 | 269 |
-| last60d | 2026-10-10 | 2 | 97 | 19 | 58 | 31 | 540 |
-| 90d | 2026-09-10 | 4 | 117 | 21 | 102 | 41 | 879 |
-| last180d | 2026-06-12 | 7 | 142 | 26 | 163 | 55 | 1302 |
-| 360d | 2025-12-14 | 11 | 192 | 27 | 301 | 91 | 1770 |
-| last720d | 2024-12-19 | 23 | 312 | 35 | 640 | 143 | 2101 |
+| 30d | 2026-11-10 | 1 | 67 | 16 | 26 | 19 | 273 |
+| last60d | 2026-10-11 | 2 | 99 | 19 | 58 | 32 | 544 |
+| 90d | 2026-09-11 | 4 | 117 | 21 | 100 | 41 | 883 |
+| last180d | 2026-06-13 | 7 | 144 | 25 | 164 | 56 | 1306 |
+| 360d | 2025-12-15 | 11 | 192 | 27 | 302 | 92 | 1774 |
+| last720d | 2024-12-20 | 23 | 312 | 35 | 641 | 143 | 2096 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:41:54Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:44:25Z._
