@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,300 · **Forks**: 4,295 · **Open issues**: 8,510 · **Contributors**: 610
+- **Stars**: 47,305 · **Forks**: 4,295 · **Open issues**: 8,511 · **Contributors**: 610
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1941 · **Open PRs**: 94 · **Closed issues**: 7539 · **Open issues**: 971 · **Commits**: 20050
+- **Releases**: 163 · **Merged PRs**: 1941 · **Open PRs**: 94 · **Closed issues**: 7539 · **Open issues**: 972 · **Commits**: 20050
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 79 | 15 | 30 | 23 | 269 |
-| last60d | 2026-10-16 | 2 | 110 | 18 | 61 | 35 | 534 |
-| 90d | 2026-09-16 | 4 | 127 | 20 | 101 | 46 | 808 |
-| last180d | 2026-06-18 | 7 | 157 | 24 | 165 | 59 | 1353 |
-| 360d | 2025-12-20 | 11 | 205 | 26 | 308 | 96 | 1813 |
-| last720d | 2024-12-25 | 22 | 324 | 34 | 642 | 147 | 2125 |
+| 30d | 2026-11-16 | 0 | 79 | 15 | 29 | 24 | 269 |
+| last60d | 2026-10-17 | 2 | 110 | 18 | 61 | 36 | 534 |
+| 90d | 2026-09-17 | 4 | 127 | 20 | 100 | 47 | 808 |
+| last180d | 2026-06-19 | 7 | 156 | 24 | 165 | 60 | 1353 |
+| 360d | 2025-12-21 | 11 | 205 | 26 | 307 | 97 | 1813 |
+| last720d | 2024-12-26 | 22 | 323 | 34 | 641 | 148 | 2125 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:36:52Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:14:24Z._
