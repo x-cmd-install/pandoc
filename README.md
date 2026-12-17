@@ -14,11 +14,11 @@ x install pandoc
 
 ## Code insight
 
-Total: **123,297** lines of code across **605** files in the top 5 languages.
+Total: **123,347** lines of code across **605** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 105,092 | 14,063 | 10,029 | 368 |
+| Haskell | 105,143 | 14,068 | 10,035 | 368 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
 | Yaml | 2,583 | 173 | 55 | 132 |
@@ -42,44 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `3.14` (2026-11-12)
-- **Last commit**: 2026-12-15
+- **Latest**: `3.15` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,305 · **Forks**: 4,295 · **Open issues**: 8,511 · **Contributors**: 610
+- **Stars**: 47,309 · **Forks**: 4,092 · **Open issues**: 8,511 · **Contributors**: 610
 
 ## Totals (cumulative)
 
-- **Releases**: 163 · **Merged PRs**: 1941 · **Open PRs**: 94 · **Closed issues**: 7539 · **Open issues**: 972 · **Commits**: 20050
+- **Releases**: 164 · **Merged PRs**: 1942 · **Open PRs**: 93 · **Closed issues**: 7539 · **Open issues**: 972 · **Commits**: 20064
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 79 | 15 | 29 | 24 | 269 |
-| last60d | 2026-10-17 | 2 | 110 | 18 | 61 | 36 | 534 |
-| 90d | 2026-09-17 | 4 | 127 | 20 | 100 | 47 | 808 |
-| last180d | 2026-06-19 | 7 | 156 | 24 | 165 | 60 | 1353 |
-| 360d | 2025-12-21 | 11 | 205 | 26 | 307 | 97 | 1813 |
-| last720d | 2024-12-26 | 22 | 323 | 34 | 641 | 148 | 2125 |
+| 30d | 2026-11-17 | 1 | 80 | 14 | 29 | 24 | 284 |
+| last60d | 2026-10-18 | 3 | 111 | 17 | 61 | 36 | 549 |
+| 90d | 2026-09-18 | 5 | 126 | 19 | 100 | 47 | 823 |
+| last180d | 2026-06-20 | 8 | 157 | 23 | 165 | 60 | 1368 |
+| 360d | 2025-12-22 | 12 | 206 | 25 | 307 | 97 | 1828 |
+| last720d | 2024-12-27 | 23 | 324 | 33 | 641 | 148 | 2139 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [pandoc-3.14-1-amd64.deb](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-1-amd64.deb) | 34.4 MiB | `other` |
-| [pandoc-3.14-1-arm64.deb](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-1-arm64.deb) | 36.9 MiB | `other` |
-| [pandoc-3.14-arm64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-arm64-macOS.pkg) | 41.5 MiB | `native/darwin/arm64` |
-| [pandoc-3.14-arm64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-arm64-macOS.zip) | 41.7 MiB | `native/darwin/arm64` |
-| [pandoc-3.14-linux-amd64.tar.gz](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-amd64.tar.gz) | 34.9 MiB | `native/linux/x64` |
-| [pandoc-3.14-linux-arm64.tar.gz](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-arm64.tar.gz) | 37.4 MiB | `native/linux/arm64` |
-| [pandoc-3.14-wasm.zip](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-wasm.zip) | 16.3 MiB | `other` |
-| [pandoc-3.14-windows-x86_64.msi](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.msi) | 41.3 MiB | `native/win/x64` |
-| [pandoc-3.14-windows-x86_64.zip](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.zip) | 41.6 MiB | `native/win/x64` |
-| [pandoc-3.14-x86_64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.pkg) | 26.2 MiB | `native/darwin/x64` |
-| [pandoc-3.14-x86_64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-x86_64-macOS.zip) | 26.2 MiB | `native/darwin/x64` |
+| [pandoc-3.15-1-amd64.deb](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-1-amd64.deb) | 36.5 MiB | `other` |
+| [pandoc-3.15-1-arm64.deb](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-1-arm64.deb) | 39.2 MiB | `other` |
+| [pandoc-3.15-arm64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.pkg) | 44.2 MiB | `native/darwin/arm64` |
+| [pandoc-3.15-arm64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.zip) | 44.4 MiB | `native/darwin/arm64` |
+| [pandoc-3.15-linux-amd64.tar.gz](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz) | 37.1 MiB | `native/linux/x64` |
+| [pandoc-3.15-linux-arm64.tar.gz](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-arm64.tar.gz) | 39.7 MiB | `native/linux/arm64` |
+| [pandoc-3.15-wasm.zip](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-wasm.zip) | 18.0 MiB | `other` |
+| [pandoc-3.15-windows-x86_64.msi](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.msi) | 43.8 MiB | `native/win/x64` |
+| [pandoc-3.15-windows-x86_64.zip](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-windows-x86_64.zip) | 44.1 MiB | `native/win/x64` |
+| [pandoc-3.15-x86_64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.pkg) | 29.1 MiB | `native/darwin/x64` |
+| [pandoc-3.15-x86_64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip) | 29.1 MiB | `native/darwin/x64` |
 
 ## Improve this data
 
@@ -90,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T14:14:24Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:05:44Z._
