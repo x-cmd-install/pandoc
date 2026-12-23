@@ -14,14 +14,14 @@ x install pandoc
 
 ## Code insight
 
-Total: **123,790** lines of code across **607** files in the top 5 languages.
+Total: **123,827** lines of code across **607** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 105,558 | 14,275 | 10,096 | 370 |
+| Haskell | 105,594 | 14,297 | 10,099 | 370 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
-| Yaml | 2,586 | 173 | 55 | 132 |
+| Yaml | 2,587 | 173 | 55 | 132 |
 | Html | 1,472 | 24 | 30 | 12 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.15` (2026-12-17)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-23
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,342 · **Forks**: 4,093 · **Open issues**: 8,519 · **Contributors**: 611
+- **Stars**: 47,353 · **Forks**: 4,097 · **Open issues**: 8,520 · **Contributors**: 611
 
 ## Totals (cumulative)
 
-- **Releases**: 164 · **Merged PRs**: 1947 · **Open PRs**: 102 · **Closed issues**: 7544 · **Open issues**: 975 · **Commits**: 20101
+- **Releases**: 164 · **Merged PRs**: 1949 · **Open PRs**: 103 · **Closed issues**: 7544 · **Open issues**: 976 · **Commits**: 20112
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 48 | 23 | 28 | 26 | 314 |
-| last60d | 2026-10-23 | 3 | 110 | 26 | 55 | 34 | 547 |
-| 90d | 2026-09-23 | 5 | 128 | 27 | 101 | 51 | 803 |
-| last180d | 2026-06-25 | 8 | 159 | 32 | 165 | 61 | 1413 |
-| 360d | 2025-12-27 | 12 | 209 | 34 | 310 | 100 | 1874 |
-| last720d | 2025-01-01 | 23 | 329 | 42 | 643 | 152 | 2172 |
+| 30d | 2026-11-23 | 1 | 49 | 24 | 26 | 27 | 327 |
+| last60d | 2026-10-24 | 3 | 112 | 27 | 54 | 35 | 560 |
+| 90d | 2026-09-24 | 5 | 129 | 28 | 101 | 52 | 816 |
+| last180d | 2026-06-26 | 8 | 161 | 33 | 164 | 62 | 1426 |
+| 360d | 2025-12-28 | 12 | 210 | 35 | 308 | 101 | 1887 |
+| last720d | 2025-01-02 | 23 | 331 | 43 | 643 | 153 | 2183 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:23Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:22Z._
