@@ -14,11 +14,11 @@ x install pandoc
 
 ## Code insight
 
-Total: **123,827** lines of code across **607** files in the top 5 languages.
+Total: **123,853** lines of code across **607** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 105,594 | 14,297 | 10,099 | 370 |
+| Haskell | 105,620 | 14,309 | 10,100 | 370 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
 | Yaml | 2,587 | 173 | 55 | 132 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.15` (2026-12-17)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,353 · **Forks**: 4,097 · **Open issues**: 8,520 · **Contributors**: 611
+- **Stars**: 47,363 · **Forks**: 4,083 · **Open issues**: 8,522 · **Contributors**: 611
 
 ## Totals (cumulative)
 
-- **Releases**: 164 · **Merged PRs**: 1949 · **Open PRs**: 103 · **Closed issues**: 7544 · **Open issues**: 976 · **Commits**: 20112
+- **Releases**: 164 · **Merged PRs**: 1950 · **Open PRs**: 102 · **Closed issues**: 7546 · **Open issues**: 976 · **Commits**: 20120
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 49 | 24 | 26 | 27 | 327 |
-| last60d | 2026-10-24 | 3 | 112 | 27 | 54 | 35 | 560 |
-| 90d | 2026-09-24 | 5 | 129 | 28 | 101 | 52 | 816 |
-| last180d | 2026-06-26 | 8 | 161 | 33 | 164 | 62 | 1426 |
-| 360d | 2025-12-28 | 12 | 210 | 35 | 308 | 101 | 1887 |
-| last720d | 2025-01-02 | 23 | 331 | 43 | 643 | 153 | 2183 |
+| 30d | 2026-11-24 | 1 | 50 | 21 | 28 | 27 | 339 |
+| last60d | 2026-10-25 | 3 | 113 | 26 | 56 | 35 | 572 |
+| 90d | 2026-09-25 | 5 | 129 | 27 | 95 | 46 | 828 |
+| last180d | 2026-06-27 | 8 | 162 | 32 | 166 | 62 | 1438 |
+| 360d | 2025-12-29 | 12 | 211 | 34 | 310 | 101 | 1899 |
+| last720d | 2025-01-03 | 23 | 331 | 42 | 645 | 153 | 2189 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:22Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:06:11Z._
