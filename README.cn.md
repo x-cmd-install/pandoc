@@ -48,22 +48,22 @@ x install pandoc
 
 ## 流行度
 
-- **Star**: 47,401 · **Fork**: 4,089 · **开放 issue**: 8,527 · **贡献者**: 614
+- **Star**: 47,417 · **Fork**: 4,093 · **开放 issue**: 8,531 · **贡献者**: 614
 
 ## 累计统计
 
-- **发布数**: 164 · **已合并 PR**: 1958 · **开放 PR**: 101 · **已关闭 issue**: 7552 · **开放 issue**: 975 · **提交数**: 20135
+- **发布数**: 164 · **已合并 PR**: 1958 · **开放 PR**: 101 · **已关闭 issue**: 7553 · **开放 issue**: 978 · **提交数**: 20135
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 57 | 19 | 32 | 26 | 234 |
-| last60d | 2026-10-28 | 2 | 117 | 25 | 59 | 34 | 556 |
-| 90d | 2026-09-28 | 5 | 136 | 26 | 98 | 46 | 756 |
-| last180d | 2026-06-30 | 8 | 169 | 31 | 166 | 63 | 1449 |
-| 360d | 2026-01-01 | 12 | 219 | 33 | 312 | 102 | 1904 |
-| last720d | 2025-01-06 | 23 | 339 | 41 | 647 | 154 | 2202 |
+| 30d | 2026-11-28 | 1 | 57 | 19 | 32 | 28 | 234 |
+| last60d | 2026-10-29 | 2 | 112 | 24 | 53 | 37 | 556 |
+| 90d | 2026-09-29 | 5 | 136 | 26 | 98 | 49 | 756 |
+| last180d | 2026-07-01 | 8 | 169 | 31 | 166 | 66 | 1449 |
+| 360d | 2026-01-02 | 12 | 217 | 33 | 313 | 105 | 1904 |
+| last720d | 2025-01-07 | 23 | 339 | 41 | 648 | 157 | 2196 |
 
 ## Release 资产
 
@@ -81,6 +81,24 @@ x install pandoc
 | [pandoc-3.15-x86_64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.pkg) | 29.1 MiB | `native/darwin/x64` |
 | [pandoc-3.15-x86_64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip) | 29.1 MiB | `native/darwin/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pandoc) 上共有 **303** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**125** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.14` | ⚠️ outdated |
+| Debian 14 | `3.11` | ⚠️ outdated |
+| Debian 13 | `3.1.11.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.7.0.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.1.3` | ⚠️ outdated |
+| Arch | `3.11` | ⚠️ outdated |
+| Homebrew | `3.15` | ✅ latest |
+| Fedora rawhide | `3.7.0.2` | ⚠️ outdated |
+| Nix unstable | `3.11` | ⚠️ outdated |
+| Void | `3.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.14` | ⚠️ outdated |
+
 ## 改进这些数据
 
 pandoc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pandoc` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +108,4 @@ pandoc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:46:43Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:33:48Z._
