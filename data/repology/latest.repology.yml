@@ -1,9 +1,46 @@
+- repo: kali_rolling
+  subrepo: main
+  srcname: pandoc
+  binnames:
+    - pandoc
+  visiblename: pandoc
+  version: "3.11"
+  origversion: 3.11-1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
+    - swt@techie.net
+  categories:
+    - text
+- repo: kiss_community
+  subrepo: community
+  srcname: pandoc-bin
+  visiblename: pandoc-bin
+  version: 3.10.1
+  origversion: null
+  status: outdated
+  maintainers:
+    - cedric@vouivre.org
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: haskell-pandoc
+  binname: haskell-pandoc
+  visiblename: haskell-pandoc
+  version: "3.11"
+  origversion: 3.11-68
+  status: outdated
+  summary: Conversion between markup formats
+  licenses:
+    - GPL-2.0-or-later
 - repo: aerynos
   srcname: pandoc
   visiblename: pandoc
-  version: 3.12.1
+  version: "3.15"
   origversion: null
-  status: outdated
+  status: newest
   summary: Universal markup converter
   licenses:
     - BSD-3-Clause
@@ -30,9 +67,9 @@
     - pandoc
     - pandoc-debuginfo
   visiblename: pandoc
-  version: "3.12"
-  origversion: 3.12-alt1
-  status: outdated
+  version: "3.15"
+  origversion: 3.15-alt1
+  status: newest
   summary: Markup conversion tool for markdown
   maintainers:
     - ancieg@altlinux.org
@@ -44,21 +81,14 @@
   srcname: app-doc/pandoc
   binname: pandoc
   visiblename: pandoc
-  version: "3.13"
+  version: "3.15"
   origversion: null
-  status: outdated
+  status: newest
   summary: Universal markup converter
   maintainers:
     - fallback-mnt-aosc@repology
   categories:
     - doc
-- repo: homebrew
-  srcname: pandoc
-  visiblename: pandoc
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Swiss-army knife of markup format conversion
 - repo: apertis_v2026
   subrepo: v2026/development
   srcname: haskell-pandoc
@@ -123,7 +153,7 @@
   binname: haskell-pandoc
   visiblename: haskell-pandoc
   version: "3.11"
-  origversion: 3.11-59
+  origversion: 3.11-86
   status: outdated
   summary: Conversion between markup formats
   licenses:
@@ -132,8 +162,8 @@
   srcname: pandoc-bin
   binname: pandoc-bin
   visiblename: pandoc-bin
-  version: "3.14"
-  origversion: 3.14-1
+  version: "3.15"
+  origversion: 3.15-1
   status: newest
   summary: Conversion between documentation formats
   maintainers:
@@ -166,14 +196,14 @@
 - repo: chocolatey
   binname: pandoc
   visiblename: Pandoc
-  version: 3.14.0
+  version: 3.15.0
   origversion: null
   status: newest
   summary: A universal document converter.
 - repo: chromebrew
   srcname: pandoc
   visiblename: pandoc
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
   summary: Universal markup converter
@@ -193,7 +223,7 @@
   subrepo: contrib
   srcname: pandoc-bin
   visiblename: pandoc-bin
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
   summary: Conversion between markup formats, "Bin"-Edition
@@ -234,40 +264,23 @@
     - misc
 - repo: debian_14
   subrepo: forky/main
-  srcname: haskell-pandoc
+  srcname: pandoc
   binnames:
-    - libghc-pandoc-dev
-    - libghc-pandoc-prof
-    - libghc-pandoc-doc
-    - pandoc-data
-  visiblename: haskell-pandoc
+    - pandoc
+  visiblename: pandoc
   version: "3.11"
   origversion: 3.11-1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
     - swt@techie.net
   categories:
-    - misc
+    - text
 - repo: debian_14
   subrepo: forky/main
-  srcname: pandoc
-  binnames:
-    - pandoc
-  visiblename: pandoc
-  version: "3.11"
-  origversion: 3.11-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
-    - swt@techie.net
-  categories:
-    - text
-- repo: debian_unstable
-  subrepo: sid/main
   srcname: haskell-pandoc
   binnames:
     - libghc-pandoc-dev
@@ -285,12 +298,29 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
+  srcname: haskell-pandoc
+  binnames:
+    - libghc-pandoc-dev
+    - libghc-pandoc-prof
+    - libghc-pandoc-doc
+    - pandoc-data
+  visiblename: haskell-pandoc
+  version: "3.14"
+  origversion: 3.14-1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - swt@techie.net
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
   srcname: pandoc
   binnames:
     - pandoc
   visiblename: pandoc
-  version: "3.11"
-  origversion: 3.11-1
+  version: "3.14"
+  origversion: 3.14-1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
@@ -309,8 +339,8 @@
     - libghc-pandoc-doc
     - pandoc-data
   visiblename: haskell-pandoc
-  version: "3.11"
-  origversion: 3.11-1
+  version: "3.14"
+  origversion: 3.14-1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
@@ -323,8 +353,8 @@
   binnames:
     - pandoc
   visiblename: pandoc
-  version: "3.11"
-  origversion: 3.11-1
+  version: "3.14"
+  origversion: 3.14-1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
@@ -353,23 +383,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: pandoc
-  binnames:
-    - pandoc-common
-    - ghc-pandoc
-    - ghc-pandoc-devel
-    - ghc-pandoc-prof
-  visiblename: pandoc
-  version: 3.1.11.1
-  origversion: 3.1.11.1-31.fc41
-  status: outdated
-  summary: Conversion between markup formats
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: pandoc
   binnames:
@@ -386,7 +399,7 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: pandoc
   binnames:
@@ -396,7 +409,7 @@
     - ghc-pandoc-prof
   visiblename: pandoc
   version: 3.1.11.1
-  origversion: 3.1.11.1-32.fc42
+  origversion: 3.1.11.1-31.fc41
   status: outdated
   summary: Conversion between markup formats
   licenses:
@@ -420,6 +433,23 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: pandoc
+  binnames:
+    - pandoc-common
+    - ghc-pandoc
+    - ghc-pandoc-devel
+    - ghc-pandoc-prof
+  visiblename: pandoc
+  version: 3.1.11.1
+  origversion: 3.1.11.1-32.fc42
+  status: outdated
+  summary: Conversion between markup formats
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: fedora_43
   subrepo: release
   srcname: pandoc
@@ -437,23 +467,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: kali_rolling
-  subrepo: main
-  srcname: pandoc
-  binnames:
-    - pandoc
-  visiblename: pandoc
-  version: "3.11"
-  origversion: 3.11-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
-    - swt@techie.net
-  categories:
-    - text
 - repo: fedora_44
   subrepo: release
   srcname: ghc-pandoc
@@ -560,35 +573,6 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
-- repo: gnuguix
-  srcname: pandoc
-  binname: pandoc
-  visiblename: pandoc
-  version: 3.7.0.2
-  origversion: null
-  status: outdated
-  summary: Conversion between documentation formats
-- repo: gnuguix
-  srcname: ghc-pandoc
-  binname: ghc-pandoc
-  visiblename: ghc-pandoc
-  version: 3.7.0.2
-  origversion: null
-  status: outdated
-  summary: Conversion between markup formats
-- repo: hackage
-  srcname: pandoc
-  visiblename: pandoc
-  version: "3.14"
-  origversion: null
-  status: newest
-  summary: Conversion between markup formats
-  maintainers:
-    - jgm@berkeley.edu
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Text
 - repo: fedora_rawhide
   subrepo: development
   srcname: ghc-pandoc
@@ -648,51 +632,12 @@
   visiblename: textproc/hs-pandoc
   version: "3.14"
   origversion: "3.14_1"
-  status: newest
+  status: outdated
   summary: Conversion between markup formats
   maintainers:
     - haskell@freebsd.org
   categories:
     - textproc
-- repo: gentoo
-  srcname: app-text/pandoc-bin
-  visiblename: app-text/pandoc-bin
-  version: "3.14"
-  origversion: null
-  status: newest
-  summary: Conversion between markup formats (binary package)
-  maintainers:
-    - xgqt@gentoo.org
-  licenses:
-    - GPL-2+
-  categories:
-    - app-text
-- repo: gentoo
-  srcname: app-text/pandoc-bin
-  visiblename: app-text/pandoc-bin
-  version: 3.12.1
-  origversion: null
-  status: legacy
-  summary: Conversion between markup formats (binary package)
-  maintainers:
-    - xgqt@gentoo.org
-  licenses:
-    - GPL-2+
-  categories:
-    - app-text
-- repo: gentoo
-  srcname: app-text/pandoc-bin
-  visiblename: app-text/pandoc-bin
-  version: "3.13"
-  origversion: null
-  status: legacy
-  summary: Conversion between markup formats (binary package)
-  maintainers:
-    - xgqt@gentoo.org
-  licenses:
-    - GPL-2+
-  categories:
-    - app-text
 - repo: gentoo
   srcname: dev-haskell/pandoc
   visiblename: dev-haskell/pandoc
@@ -719,12 +664,74 @@
     - GPL-2+
   categories:
     - dev-haskell
+- repo: gentoo
+  srcname: app-text/pandoc-bin
+  visiblename: app-text/pandoc-bin
+  version: "3.14"
+  origversion: null
+  status: legacy
+  summary: Conversion between markup formats (binary package)
+  maintainers:
+    - xgqt@gentoo.org
+  licenses:
+    - GPL-2+
+  categories:
+    - app-text
+- repo: gentoo
+  srcname: app-text/pandoc-bin
+  visiblename: app-text/pandoc-bin
+  version: "3.15"
+  origversion: null
+  status: newest
+  summary: Conversion between markup formats (binary package)
+  maintainers:
+    - xgqt@gentoo.org
+  licenses:
+    - GPL-2+
+  categories:
+    - app-text
+- repo: gnuguix
+  srcname: ghc-pandoc
+  binname: ghc-pandoc
+  visiblename: ghc-pandoc
+  version: 3.7.0.2
+  origversion: null
+  status: outdated
+  summary: Conversion between markup formats
+- repo: gnuguix
+  srcname: pandoc
+  binname: pandoc
+  visiblename: pandoc
+  version: 3.7.0.2
+  origversion: null
+  status: outdated
+  summary: Conversion between documentation formats
+- repo: hackage
+  srcname: pandoc
+  visiblename: pandoc
+  version: "3.15"
+  origversion: null
+  status: newest
+  summary: Conversion between markup formats
+  maintainers:
+    - jgm@berkeley.edu
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Text
 - repo: homebrew
   srcname: pandoc
   visiblename: pandoc
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
+  summary: Swiss-army knife of markup format conversion
+- repo: homebrew
+  srcname: pandoc
+  visiblename: pandoc
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Swiss-army knife of markup format conversion
 - repo: kali_rolling
   subrepo: main
@@ -743,15 +750,6 @@
     - swt@techie.net
   categories:
     - misc
-- repo: kiss_community
-  subrepo: community
-  srcname: pandoc-bin
-  visiblename: pandoc-bin
-  version: 3.10.1
-  origversion: null
-  status: outdated
-  maintainers:
-    - cedric@vouivre.org
 - repo: liguros_stable
   srcname: app-text/pandoc-bin
   visiblename: app-text/pandoc-bin
@@ -833,22 +831,9 @@
 - repo: liguros_develop
   srcname: app-text/pandoc-bin
   visiblename: app-text/pandoc-bin
-  version: 3.12.1
+  version: "3.15"
   origversion: null
-  status: legacy
-  summary: Conversion between markup formats (binary package)
-  maintainers:
-    - xgqt@gentoo.org
-  licenses:
-    - GPL-2+
-  categories:
-    - app-text
-- repo: liguros_develop
-  srcname: app-text/pandoc-bin
-  visiblename: app-text/pandoc-bin
-  version: "3.13"
-  origversion: null
-  status: legacy
+  status: newest
   summary: Conversion between markup formats (binary package)
   maintainers:
     - xgqt@gentoo.org
@@ -861,7 +846,7 @@
   visiblename: app-text/pandoc-bin
   version: "3.14"
   origversion: null
-  status: newest
+  status: legacy
   summary: Conversion between markup formats (binary package)
   maintainers:
     - xgqt@gentoo.org
@@ -875,7 +860,7 @@
   visiblename: pandoc
   version: "3.14"
   origversion: null
-  status: newest
+  status: outdated
   summary: Conversion between markup formats
   maintainers:
     - judaew@macports
@@ -884,24 +869,13 @@
     - GPL-3
   categories:
     - textproc
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: haskell-pandoc
-  binname: haskell-pandoc
-  visiblename: haskell-pandoc
-  version: "3.11"
-  origversion: 3.11-50
-  status: outdated
-  summary: Conversion between markup formats
-  licenses:
-    - GPL-2.0-or-later
 - repo: manjaro_testing
   subrepo: extra
   srcname: haskell-pandoc
   binname: haskell-pandoc
   visiblename: haskell-pandoc
   version: "3.11"
-  origversion: 3.11-58
+  origversion: 3.11-79
   status: outdated
   summary: Conversion between markup formats
   licenses:
@@ -912,7 +886,7 @@
   binname: haskell-pandoc
   visiblename: haskell-pandoc
   version: "3.11"
-  origversion: 3.11-59
+  origversion: 3.11-85
   status: outdated
   summary: Conversion between markup formats
   licenses:
@@ -1553,7 +1527,7 @@
   visiblename: Pandoc 64 bit
   version: "3.14"
   origversion: null
-  status: newest
+  status: outdated
   licenses:
     - GPLv2
   categories:
@@ -1580,7 +1554,42 @@
   visiblename: ghc-pandoc
   version: 3.9.0.2
   origversion: 3.9.0.2-4mamba
+  status: legacy
+  summary: GHC library and command-line tool for converting from one markup format to another
+  maintainers:
+    - silvan.calarco@mambasoft.it
+  licenses:
+    - GPL
+  categories:
+    - Applications/Publishing
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: haskell-pandoc
+  binnames:
+    - libghc-pandoc-dev
+    - libghc-pandoc-doc
+    - libghc-pandoc-prof
+    - pandoc-data
+  visiblename: haskell-pandoc
+  version: 3.1.11.1
+  origversion: 3.1.11.1-3
   status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - swt@techie.net
+  categories:
+    - haskell
+- repo: openmamba
+  subrepo: devel-autodist
+  srcname: ghc-pandoc
+  binnames:
+    - ghc-pandoc
+    - ghc-pandoc-devel
+    - ghc-pandoc-doc
+  visiblename: ghc-pandoc
+  version: "3.15"
+  origversion: 3.15-1mamba
+  status: newest
   summary: GHC library and command-line tool for converting from one markup format to another
   maintainers:
     - silvan.calarco@mambasoft.it
@@ -1594,10 +1603,10 @@
   binnames:
     - pandoc
   visiblename: pandoc
-  version: "3.11"
-  origversion: 3.11-1
-  status: outdated
-  summary: Pandoc 3.11 markup converter
+  version: "3.15"
+  origversion: 3.15-1
+  status: newest
+  summary: Pandoc 3.15 markup converter
   maintainers:
     - bero@lindev.ch
   licenses:
@@ -1652,15 +1661,15 @@
     - ghc-pandoc-doc
   visiblename: ghc-pandoc
   version: "3.14"
-  origversion: 3.14-2.2
-  status: newest
+  origversion: 3.14-4.2
+  status: outdated
   summary: Conversion between markup formats
   licenses:
     - GPL-2.0-or-later
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: pandoc
   binnames:
     - pandoc
@@ -1676,7 +1685,7 @@
   categories:
     - text
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: haskell-pandoc
   binnames:
     - libghc-pandoc-dev
@@ -1693,7 +1702,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: pandoc
   binnames:
     - pandoc
@@ -1709,7 +1718,7 @@
   categories:
     - text
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: haskell-pandoc
   binnames:
     - libghc-pandoc-dev
@@ -1740,39 +1749,27 @@
   categories:
     - app:console
 - repo: pkgsrc_2026_2
-  srcname: converters/hs-pandoc
-  binname: hs-pandoc
-  visiblename: converters/hs-pandoc
+  srcname: converters/pandoc
+  binname: pandoc
+  visiblename: converters/pandoc
   version: 3.7.0.2
-  origversion: 3.7.0.2nb1
+  origversion: null
   status: outdated
-  summary: Pandoc document conversion library
+  summary: Conversion between documentation formats
   maintainers:
-    - pkgsrc-users@netbsd.org
+    - zecrazytux@zecrazytux.net
   categories:
     - converters
 - repo: pkgsrc_2026_2
-  srcname: converters/pandoc
-  binname: pandoc
-  visiblename: converters/pandoc
+  srcname: converters/hs-pandoc
+  binname: hs-pandoc
+  visiblename: converters/hs-pandoc
   version: 3.7.0.2
-  origversion: null
+  origversion: 3.7.0.2nb1
   status: outdated
-  summary: Conversion between documentation formats
+  summary: Pandoc document conversion library
   maintainers:
-    - zecrazytux@zecrazytux.net
-  categories:
-    - converters
-- repo: pkgsrc_2026_3
-  srcname: converters/pandoc
-  binname: pandoc
-  visiblename: converters/pandoc
-  version: 3.7.0.2
-  origversion: null
-  status: outdated
-  summary: Conversion between documentation formats
-  maintainers:
-    - zecrazytux@zecrazytux.net
+    - pkgsrc-users@netbsd.org
   categories:
     - converters
 - repo: pkgsrc_2026_3
@@ -1785,6 +1782,18 @@
   summary: Pandoc document conversion library
   maintainers:
     - pkgsrc-users@netbsd.org
+  categories:
+    - converters
+- repo: pkgsrc_2026_3
+  srcname: converters/pandoc
+  binname: pandoc
+  visiblename: converters/pandoc
+  version: 3.7.0.2
+  origversion: null
+  status: outdated
+  summary: Conversion between documentation formats
+  maintainers:
+    - zecrazytux@zecrazytux.net
   categories:
     - converters
 - repo: pkgsrc_current
@@ -1827,17 +1836,17 @@
     - kiwamu@debian.or.jp
   categories:
     - text
-- repo: pureos_landing
-  subrepo: landing/main
+- repo: raspbian_stable
+  subrepo: main
   srcname: haskell-pandoc
   binnames:
     - libghc-pandoc-dev
-    - libghc-pandoc-doc
     - libghc-pandoc-prof
+    - libghc-pandoc-doc
     - pandoc-data
   visiblename: haskell-pandoc
   version: 3.1.11.1
-  origversion: 3.1.11.1-3
+  origversion: 3.1.11.1-3+rpi1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
@@ -1860,23 +1869,6 @@
     - kiwamu@debian.or.jp
   categories:
     - text
-- repo: raspbian_stable
-  subrepo: main
-  srcname: haskell-pandoc
-  binnames:
-    - libghc-pandoc-dev
-    - libghc-pandoc-prof
-    - libghc-pandoc-doc
-    - pandoc-data
-  visiblename: haskell-pandoc
-  version: 3.1.11.1
-  origversion: 3.1.11.1-3+rpi1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - swt@techie.net
-  categories:
-    - haskell
 - repo: raspbian_testing
   subrepo: main
   srcname: haskell-pandoc
@@ -1933,7 +1925,7 @@
   subrepo: main
   binname: pandoc
   visiblename: pandoc
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
   licenses:
@@ -1943,7 +1935,7 @@
   visiblename: pandoc-bin
   version: "3.14"
   origversion: null
-  status: newest
+  status: outdated
   summary: Universal markup converter.
   maintainers:
     - uglyside@yandex.ru
@@ -1952,7 +1944,7 @@
 - repo: slackbuilds
   srcname: office/pandoc-bin
   visiblename: office/pandoc-bin
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
   maintainers:
@@ -1963,12 +1955,12 @@
   srcname: pandoc
   binname: pandoc
   visiblename: pandoc
-  version: 3.10.2
+  version: "3.15"
   origversion: null
-  status: outdated
-  summary: Pandoc is a Haskell library for converting from one markup format to another, and a command-line tool that uses this library
+  status: newest
+  summary: Universal markup converter
   maintainers:
-    - clint@eschberger.info
+    - maddock.evan@vivaldi.net
   licenses:
     - GPL-2.0-or-later
   categories:
@@ -1977,12 +1969,12 @@
   srcname: pandoc
   binname: pandoc-dbginfo
   visiblename: pandoc-dbginfo
-  version: 3.10.2
+  version: "3.15"
   origversion: null
-  status: outdated
+  status: newest
   summary: Debug symbols for pandoc
   maintainers:
-    - clint@eschberger.info
+    - maddock.evan@vivaldi.net
   licenses:
     - GPL-2.0-or-later
   categories:
@@ -2000,14 +1992,14 @@
 - repo: stackage_lts
   srcname: pandoc
   visiblename: pandoc
-  version: 3.7.0.2
+  version: "3.14"
   origversion: null
   status: outdated
   summary: Conversion between markup formats
 - repo: stackage_nighly
   srcname: pandoc
   visiblename: pandoc
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
   summary: Conversion between markup formats
@@ -2015,8 +2007,8 @@
   subrepo: nonfree
   srcname: pandoc-bin
   visiblename: pandoc-bin
-  version: "3.14"
-  origversion: 3.14-1
+  version: "3.15"
+  origversion: 3.15-1
   status: newest
   summary: Conversion between markup formats, Bin-Edition
   maintainers:
@@ -2025,7 +2017,7 @@
   srcname: pandoc
   binname: pandoc
   visiblename: pandoc
-  version: "3.14"
+  version: "3.15"
   origversion: null
   status: newest
   summary: Universal markup converter
@@ -2066,22 +2058,6 @@
     - universe/text
 - repo: ubuntu_25_10
   subrepo: questing/universe
-  srcname: pandoc
-  binnames:
-    - pandoc
-  visiblename: pandoc
-  version: 3.1.11.1
-  origversion: 3.1.11.1+ds-4
-  status: outdated
-  maintainers:
-    - debian-haskell@lists.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
-  categories:
-    - universe/text
-- repo: ubuntu_25_10
-  subrepo: questing/universe
   srcname: haskell-pandoc
   binnames:
     - libghc-pandoc-dev
@@ -2097,6 +2073,22 @@
     - swt@techie.net
   categories:
     - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: pandoc
+  binnames:
+    - pandoc
+  visiblename: pandoc
+  version: 3.1.11.1
+  origversion: 3.1.11.1+ds-4
+  status: outdated
+  maintainers:
+    - debian-haskell@lists.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
+  categories:
+    - universe/text
 - repo: ubuntu_26_04
   subrepo: resolute/universe
   srcname: haskell-pandoc
@@ -2132,55 +2124,38 @@
     - universe/text
 - repo: ubuntu_26_10
   subrepo: stonking/universe
-  srcname: pandoc
+  srcname: haskell-pandoc
   binnames:
-    - pandoc
-  visiblename: pandoc
+    - libghc-pandoc-dev
+    - libghc-pandoc-prof
+    - libghc-pandoc-doc
+    - pandoc-data
+  visiblename: haskell-pandoc
   version: "3.11"
   origversion: 3.11-1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
     - swt@techie.net
   categories:
-    - universe/text
+    - universe/misc
 - repo: ubuntu_26_10
   subrepo: stonking/universe
-  srcname: haskell-pandoc
+  srcname: pandoc
   binnames:
-    - libghc-pandoc-dev
-    - libghc-pandoc-prof
-    - libghc-pandoc-doc
-    - pandoc-data
-  visiblename: haskell-pandoc
+    - pandoc
+  visiblename: pandoc
   version: "3.11"
   origversion: 3.11-1
   status: outdated
   maintainers:
     - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
     - swt@techie.net
   categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: haskell-pandoc
-  binnames:
-    - libghc-pandoc-dev
-    - libghc-pandoc-prof
-    - libghc-pandoc-doc
-    - pandoc-data
-  visiblename: haskell-pandoc
-  version: "3.11"
-  origversion: 3.11-1
-  status: outdated
-  maintainers:
-    - pkg-haskell-maintainers@lists.alioth.debian.org
-    - swt@techie.net
-  categories:
-    - universe/misc
+    - universe/text
 - repo: ubuntu_27_04
   subrepo: tenacious/universe
   srcname: pandoc
@@ -2198,6 +2173,81 @@
     - swt@techie.net
   categories:
     - universe/text
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: haskell-pandoc
+  binnames:
+    - libghc-pandoc-dev
+    - libghc-pandoc-prof
+    - libghc-pandoc-doc
+    - pandoc-data
+  visiblename: haskell-pandoc
+  version: "3.11"
+  origversion: 3.11-1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - swt@techie.net
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: haskell-pandoc
+  binnames:
+    - libghc-pandoc-dev
+    - libghc-pandoc-prof
+    - libghc-pandoc-doc
+    - pandoc-data
+  visiblename: haskell-pandoc
+  version: "3.14"
+  origversion: 3.14-1build1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - swt@techie.net
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: pandoc
+  binnames:
+    - pandoc
+  visiblename: pandoc
+  version: "3.14"
+  origversion: 3.14-1build1
+  status: outdated
+  maintainers:
+    - pkg-haskell-maintainers@lists.alioth.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
+    - swt@techie.net
+  categories:
+    - universe/text
+- repo: vaur
+  srcname: pandoc-bin
+  binname: pandoc-bin
+  visiblename: pandoc-bin
+  version: "3.15"
+  origversion: 3.15-1
+  status: newest
+  summary: Conversion between documentation formats
+  maintainers:
+    - a821@aur
+  licenses:
+    - GPL-2.0-or-later
+- repo: vaur
+  srcname: pandoc-static-git
+  binname: pandoc-static-git
+  visiblename: pandoc-static-git
+  version: 3.10.2.r14.g0ce83fb13
+  origversion: 3.10.2.r14.g0ce83fb13-1
+  status: rolling
+  summary: Conversion between markup formats (static build, dynamic Lua support)
+  maintainers:
+    - gesh@aur
+  licenses:
+    - GPL-2.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: pandoc
@@ -2238,20 +2288,53 @@
     - orphan@voidlinux.org
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q2049294
-  visiblename: Pandoc
-  version: "3.14"
-  origversion: null
-  status: newest
-  summary: free and open-source document converter
-  licenses:
-    - GNU General Public License, version 2.0
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.0.2
+- repo: deepin_25
+  subrepo: main
+  srcname: pandoc
+  binnames:
+    - pandoc
+    - pandoc-data
+    - libghc-pandoc-dev
+    - libghc-pandoc-doc
+    - libghc-pandoc-prof
+  visiblename: pandoc
+  version: 2.17.1.1
+  origversion: 2.17.1.1-3
+  status: outdated
+  maintainers:
+    - debian-haskell@lists.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
+  categories:
+    - text
+  vulnerable: true
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: pandoc
+  binnames:
+    - pandoc
+    - pandoc-data
+    - libghc-pandoc-dev
+    - libghc-pandoc-doc
+    - libghc-pandoc-prof
+  visiblename: pandoc
+  version: 2.9.2.1
+  origversion: 2.9.2.1-1+deb11u1
+  status: outdated
+  maintainers:
+    - debian-haskell@lists.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
+  categories:
+    - text
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: pandoc64
+  binname: pandoc64
+  visiblename: Pandoc 64 bit
+  version: "2.11"
   origversion: null
   status: legacy
   licenses:
@@ -2263,31 +2346,7 @@
   srcname: com.github.jgm.pandoc
   binname: com.github.jgm.pandoc
   visiblename: Pandoc
-  version: "2.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.0.3
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.0.4
+  version: 2.1.3
   origversion: null
   status: legacy
   licenses:
@@ -2299,43 +2358,7 @@
   srcname: pandoc64
   binname: pandoc64
   visiblename: Pandoc 64 bit
-  version: 2.9.1.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.0.5
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.0.6
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: pandoc64
-  binname: pandoc64
-  visiblename: Pandoc 64 bit
-  version: "2.17"
+  version: 2.2.1
   origversion: null
   status: legacy
   licenses:
@@ -2538,48 +2561,6 @@
   categories:
     - text
   vulnerable: true
-- repo: deepin_25
-  subrepo: main
-  srcname: pandoc
-  binnames:
-    - pandoc
-    - pandoc-data
-    - libghc-pandoc-dev
-    - libghc-pandoc-doc
-    - libghc-pandoc-prof
-  visiblename: pandoc
-  version: 2.17.1.1
-  origversion: 2.17.1.1-3
-  status: outdated
-  maintainers:
-    - debian-haskell@lists.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
-  categories:
-    - text
-  vulnerable: true
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: pandoc
-  binnames:
-    - pandoc
-    - pandoc-data
-    - libghc-pandoc-dev
-    - libghc-pandoc-doc
-    - libghc-pandoc-prof
-  visiblename: pandoc
-  version: 2.9.2.1
-  origversion: 2.9.2.1-1+deb11u1
-  status: outdated
-  maintainers:
-    - debian-haskell@lists.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
-  categories:
-    - text
-  vulnerable: true
 - repo: epel_7
   srcname: pandoc
   visiblename: pandoc
@@ -2684,6 +2665,18 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
+  version: 2.2.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
   vulnerable: true
 - repo: gentoo
   srcname: app-text/pandoc
@@ -2869,6 +2862,78 @@
   srcname: com.github.jgm.pandoc
   binname: com.github.jgm.pandoc
   visiblename: Pandoc
+  version: 2.0.2
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
+  version: 2.0.3
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
+  version: 2.0.4
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
+  version: 2.0.5
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
+  version: 2.0.6
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
+  version: "2.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable
+  srcname: com.github.jgm.pandoc
+  binname: com.github.jgm.pandoc
+  visiblename: Pandoc
   version: 2.1.1
   origversion: null
   status: legacy
@@ -2882,30 +2947,6 @@
   binname: com.github.jgm.pandoc
   visiblename: Pandoc
   version: 2.1.2
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.1.3
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable
-  srcname: com.github.jgm.pandoc
-  binname: com.github.jgm.pandoc
-  visiblename: Pandoc
-  version: 2.2.1
   origversion: null
   status: legacy
   licenses:
@@ -3157,18 +3198,6 @@
   srcname: pandoc64
   binname: pandoc64
   visiblename: Pandoc 64 bit
-  version: 2.2.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: pandoc64
-  binname: pandoc64
-  visiblename: Pandoc 64 bit
   version: 2.2.2
   origversion: null
   status: legacy
@@ -3373,6 +3402,18 @@
   srcname: pandoc64
   binname: pandoc64
   visiblename: Pandoc 64 bit
+  version: 2.9.1.1
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: pandoc64
+  binname: pandoc64
+  visiblename: Pandoc 64 bit
   version: 2.9.2
   origversion: null
   status: legacy
@@ -3410,18 +3451,6 @@
   binname: pandoc64
   visiblename: Pandoc 64 bit
   version: 2.10.1
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Productivity
-  vulnerable: true
-- repo: npackd_stable64
-  srcname: pandoc64
-  binname: pandoc64
-  visiblename: Pandoc 64 bit
-  version: "2.11"
   origversion: null
   status: legacy
   licenses:
@@ -3637,6 +3666,18 @@
   srcname: pandoc64
   binname: pandoc64
   visiblename: Pandoc 64 bit
+  version: "2.17"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Productivity
+  vulnerable: true
+- repo: npackd_stable64
+  srcname: pandoc64
+  binname: pandoc64
+  visiblename: Pandoc 64 bit
   version: 2.17.1
   origversion: null
   status: legacy
@@ -3802,13 +3843,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: pld
-  srcname: pandoc
-  visiblename: pandoc
-  version: 2.9.2.1
-  origversion: 2.9.2.1-3
-  status: outdated
-  vulnerable: true
 - repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: pandoc
@@ -3852,6 +3886,13 @@
   summary: General markup converter
   categories:
     - Sciences/Mathematics
+  vulnerable: true
+- repo: pld
+  srcname: pandoc
+  visiblename: pandoc
+  version: 2.9.2.1
+  origversion: 2.9.2.1-3
+  status: outdated
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -4051,6 +4092,23 @@
   vulnerable: true
 - repo: ubuntu_24_04
   subrepo: noble/universe
+  srcname: pandoc
+  binnames:
+    - pandoc
+  visiblename: pandoc
+  version: 3.1.3
+  origversion: 3.1.3+ds-2
+  status: outdated
+  maintainers:
+    - debian-haskell@lists.debian.org
+    - clint@debian.org
+    - dr@jones.dk
+    - kiwamu@debian.or.jp
+  categories:
+    - universe/text
+  vulnerable: true
+- repo: ubuntu_24_04
+  subrepo: noble/universe
   srcname: haskell-pandoc
   binnames:
     - libghc-pandoc-dev
@@ -4066,21 +4124,4 @@
     - swt@techie.net
   categories:
     - universe/misc
-  vulnerable: true
-- repo: ubuntu_24_04
-  subrepo: noble/universe
-  srcname: pandoc
-  binnames:
-    - pandoc
-  visiblename: pandoc
-  version: 3.1.3
-  origversion: 3.1.3+ds-2
-  status: outdated
-  maintainers:
-    - debian-haskell@lists.debian.org
-    - clint@debian.org
-    - dr@jones.dk
-    - kiwamu@debian.or.jp
-  categories:
-    - universe/text
   vulnerable: true
