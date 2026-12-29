@@ -14,11 +14,11 @@ x install pandoc
 
 ## Code insight
 
-Total: **126,816** lines of code across **619** files in the top 5 languages.
+Total: **126,820** lines of code across **619** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 108,565 | 14,850 | 10,293 | 382 |
+| Haskell | 108,569 | 14,851 | 10,294 | 382 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
 | Yaml | 2,591 | 173 | 55 | 132 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.15` (2026-12-17)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-29
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 47,417 · **Forks**: 4,093 · **Open issues**: 8,531 · **Contributors**: 614
+- **Stars**: 47,434 · **Forks**: 4,097 · **Open issues**: 8,536 · **Contributors**: 615
 
 ## Totals (cumulative)
 
-- **Releases**: 164 · **Merged PRs**: 1958 · **Open PRs**: 101 · **Closed issues**: 7553 · **Open issues**: 978 · **Commits**: 20135
+- **Releases**: 164 · **Merged PRs**: 1959 · **Open PRs**: 102 · **Closed issues**: 7556 · **Open issues**: 980 · **Commits**: 20138
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 57 | 19 | 32 | 28 | 234 |
-| last60d | 2026-10-29 | 2 | 112 | 24 | 53 | 37 | 556 |
-| 90d | 2026-09-29 | 5 | 136 | 26 | 98 | 49 | 756 |
-| last180d | 2026-07-01 | 8 | 169 | 31 | 166 | 66 | 1449 |
-| 360d | 2026-01-02 | 12 | 217 | 33 | 313 | 105 | 1904 |
-| last720d | 2025-01-07 | 23 | 339 | 41 | 648 | 157 | 2196 |
+| 30d | 2026-11-29 | 1 | 57 | 20 | 34 | 30 | 237 |
+| last60d | 2026-10-30 | 2 | 104 | 24 | 55 | 38 | 559 |
+| 90d | 2026-09-30 | 4 | 136 | 27 | 99 | 51 | 759 |
+| last180d | 2026-07-02 | 8 | 170 | 32 | 169 | 68 | 1452 |
+| 360d | 2026-01-03 | 12 | 218 | 34 | 311 | 107 | 1907 |
+| last720d | 2025-01-08 | 23 | 340 | 42 | 650 | 158 | 2195 |
 
 ## Release assets
 
@@ -83,7 +83,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **303** distros on [repology.org](https://repology.org/project/pandoc). **21** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
+Reported by **302** distros on [repology.org](https://repology.org/project/pandoc). **21** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -108,4 +108,4 @@ Install metadata for pandoc lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:33:47Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:10:25Z._
