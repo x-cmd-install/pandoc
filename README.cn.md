@@ -14,11 +14,11 @@ x install pandoc
 
 ## 代码洞察
 
-合计: **127,713** 行代码（覆盖前 5 种语言、共 **621** 个文件）。
+合计: **127,725** 行代码（覆盖前 5 种语言、共 **621** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Haskell | 109,453 | 15,069 | 10,359 | 384 |
+| Haskell | 109,464 | 15,075 | 10,360 | 384 |
 | Xml | 4,489 | 0 | 2 | 47 |
 | Lua | 3,207 | 178 | 202 | 46 |
 | Yaml | 2,591 | 173 | 55 | 132 |
@@ -43,27 +43,27 @@ x install pandoc
 ## 发布
 
 - **最新版本**: `3.15` (2026-12-17)
-- **最近提交**: 2026-12-31
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 47,454 · **Fork**: 4,101 · **开放 issue**: 8,542 · **贡献者**: 616
+- **Star**: 47,468 · **Fork**: 4,104 · **开放 issue**: 8,542 · **贡献者**: 617
 
 ## 累计统计
 
-- **发布数**: 164 · **已合并 PR**: 1960 · **开放 PR**: 107 · **已关闭 issue**: 7561 · **开放 issue**: 981 · **提交数**: 20152
+- **发布数**: 164 · **已合并 PR**: 1964 · **开放 PR**: 109 · **已关闭 issue**: 7563 · **开放 issue**: 979 · **提交数**: 20156
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 54 | 22 | 36 | 30 | 254 |
-| last60d | 2026-11-01 | 2 | 105 | 29 | 58 | 39 | 576 |
-| 90d | 2026-10-02 | 4 | 136 | 32 | 96 | 52 | 776 |
-| last180d | 2026-07-04 | 8 | 169 | 37 | 173 | 69 | 1469 |
-| 360d | 2026-01-05 | 12 | 218 | 39 | 315 | 108 | 1924 |
-| last720d | 2025-01-10 | 23 | 340 | 47 | 653 | 159 | 2208 |
+| 30d | 2026-12-02 | 1 | 58 | 24 | 37 | 27 | 258 |
+| last60d | 2026-11-02 | 2 | 108 | 31 | 59 | 37 | 580 |
+| 90d | 2026-10-03 | 4 | 140 | 34 | 98 | 50 | 780 |
+| last180d | 2026-07-05 | 8 | 173 | 39 | 174 | 67 | 1473 |
+| 360d | 2026-01-06 | 12 | 221 | 41 | 316 | 106 | 1928 |
+| last720d | 2025-01-11 | 23 | 344 | 49 | 651 | 157 | 2210 |
 
 ## Release 资产
 
@@ -81,6 +81,24 @@ x install pandoc
 | [pandoc-3.15-x86_64-macOS.pkg](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.pkg) | 29.1 MiB | `native/darwin/x64` |
 | [pandoc-3.15-x86_64-macOS.zip](https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-x86_64-macOS.zip) | 29.1 MiB | `native/darwin/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/pandoc) 上共有 **300** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**122** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.14` | ⚠️ outdated |
+| Debian 14 | `3.11` | ⚠️ outdated |
+| Debian 13 | `3.1.11.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.7.0.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.1.3` | ⚠️ outdated |
+| Arch | `3.11` | ⚠️ outdated |
+| Homebrew | `3.15` | ✅ latest |
+| Fedora rawhide | `3.7.0.2` | ⚠️ outdated |
+| Nix unstable | `3.11` | ⚠️ outdated |
+| Void | `3.6` | ⚠️ outdated |
+| openSUSE Tumbleweed | `3.15` | ✅ latest |
+
 ## 改进这些数据
 
 pandoc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pandoc` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -90,4 +108,4 @@ pandoc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T06:22:31Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T06:55:35Z._
